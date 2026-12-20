@@ -130,18 +130,18 @@ header .actions button{padding-inline:11px;white-space:nowrap}
 #copied{position:fixed;z-index:15;top:82px;left:50%;transform:translateX(-50%);border-radius:9px;background:#22473f;color:#fff;padding:11px 18px;box-shadow:0 2px 10px #0002;font-weight:500;white-space:nowrap;pointer-events:none}
 #copied:empty{display:none}
 #views{overflow-x:auto;max-width:98%;scrollbar-width:none}
-@media(max-width:1290px){
+@media(max-width:1420px){
  #rooms a{padding:8px 10px}
  header .actions #info,header .actions #shot,header .actions #share{font-size:0;gap:0;padding:10px}
 }
-@media(max-width:1070px){
+@media(max-width:1180px){
  #rooms svg{display:none}
  header .actions #download{font-size:0;gap:0;padding:10px}
  header .actions{gap:2px}
  header{padding-inline:14px;gap:8px}
  #rooms a{font-size:12.5px;padding-inline:10px}
 }
-@media(min-width:801px) and (max-width:900px){
+@media(min-width:801px) and (max-width:996px){
  #rooms a{padding-inline:7px;font-size:12px}
  header .brand>svg{display:none}
  header .brand h1{font-size:22px}
@@ -157,7 +157,7 @@ header .actions button{padding-inline:11px;white-space:nowrap}
  #copied{top:104px}
  #hud button{width:36px;height:36px}
 }
-@media(max-width:526px){
+@media(max-width:620px){
  #rooms svg{display:none}
  #rooms a{font-size:12px;padding-inline:4px}
  header .actions #info,header .actions #shot,header .actions #share,header .actions #download{padding:9px}
@@ -174,11 +174,14 @@ header .actions button{padding-inline:11px;white-space:nowrap}
  header .actions #info,header .actions #shot,header .actions #share,header .actions #download{padding:7px}
  #rooms a{font-size:10.75px}
 }
+@media(max-width:420px){#rooms a{font-size:clamp(9.7px,2.95vw,12px);padding-inline:1px}#rooms{gap:0}} 
+@media(max-width:800px) and (max-height:510px){article{position:relative;height:calc(100dvh - 58px);min-height:260px}}
 html.offline #rooms,html.offline #share{display:none}
 html.offline .area{display:none}
 </style>
+<script></script>
 <script>if(location.protocol==='file:')document.documentElement.className='offline'</script>
-<meta name="description" content="Интерактивные модели четырёх помещений. Варианты расстановки мебели, планы и размеры.">
+<meta name="description" content="Квартира в 3D. Спальня, коридор, кухня, гардеробная и ванная. Варианты расстановки мебели, планы и размеры.">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23244f47%22%20stroke-width%3D%221.65%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M3%2021V11a9%209%200%201%201%2018%200v10H3ZM8%2021V11a4%204%200%200%201%208%200v10%22%2F%3E%3C%2Fsvg%3E"></head>
 <body data-room="wardrobe">
@@ -186,7 +189,7 @@ html.offline .area{display:none}
   <div class="brand"><svg width="30" height="34" viewBox="0 0 30 34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 32V15a13 13 0 0 1 26 0v17H2Zm6 0V15a7 7 0 0 1 14 0v17m-7-22v22"/></svg>
     <h1>Гардеробная</h1><span class="area">3,21 м²</span>
   </div>
-  <div role="navigation" aria-label="Помещения" id="rooms"><a href="./index.html" data-room="kitchen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zM3 11h18M11 11v9M6 8h3m6 0h3M7 14v2m7-2h4"/></svg>Кухня</a><a href="./hall.html" data-room="hall"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M6 21V3h12v18M14 12h1M9 21V6h6"/></svg>Прихожая</a><a href="./wardrobe.html" data-room="wardrobe" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7a3 3 0 1 1 4 2.8c-1 .4-1 1.3-1 2.2L3 18v1h18v-1l-9-6"/></svg>Гардеробная</a><a href="./bath.html" data-room="bath"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M4 12v2a5 5 0 0 0 5 5h6a5 5 0 0 0 5-5v-2M5 11V6a3 3 0 0 1 6 0M9 7h4M7 19v2m10-2v2"/></svg>Ванная</a></div><div class="actions">
+  <div role="navigation" aria-label="Помещения" id="rooms"><a href="./flat.html" data-room="flat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-7 9 7v12H3ZM9 21v-8h6v8"/></svg>Квартира</a><a href="./index.html" data-room="kitchen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zM3 11h18M11 11v9M6 8h3m6 0h3M7 14v2m7-2h4"/></svg>Кухня</a><a href="./hall.html" data-room="hall"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M6 21V3h12v18M14 12h1M9 21V6h6"/></svg>Прихожая</a><a href="./wardrobe.html" data-room="wardrobe" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7a3 3 0 1 1 4 2.8c-1 .4-1 1.3-1 2.2L3 18v1h18v-1l-9-6"/></svg>Гардеробная</a><a href="./bath.html" data-room="bath"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M4 12v2a5 5 0 0 0 5 5h6a5 5 0 0 0 5-5v-2M5 11V6a3 3 0 0 1 6 0M9 7h4M7 19v2m10-2v2"/></svg>Ванная</a></div><div class="actions">
     <button id="info" title="Размеры и допущения" aria-label="Размеры и допущения" data-icon="info">О проекте</button>
     <button id="shot" aria-label="Сохранить кадр" title="Сохранить кадр" data-icon="camera">Снимок</button>
     <button id="share" aria-label="Скопировать ссылку на выбранный вид" title="Скопировать ссылку на выбранный вид"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15l6-6M7 11l-2.5 2.5a4 4 0 1 0 6 6L13 17m4-4 2.5-2.5a4 4 0 1 0-6-6L11 7"/></svg>Ссылка</button><button id="download" title="Скачать автономную модель" aria-label="Скачать автономную модель" data-icon="down">Скачать 3D</button>
@@ -4355,7 +4358,7 @@ three/build/three.module.js:
   window.addEventListener('pageshow',rooms)
   function save(){
     const q=new URLSearchParams()
-    const view=doc.querySelector('[data-view]'+pressed)?.dataset.view
+    const view=doc.body.dataset.view||doc.querySelector('[data-view]'+pressed)?.dataset.view
     const index=doc.querySelector('[data-layout]'+pressed)?.dataset.layout
     if(index!=null)q.set(room==='wardrobe'?'variant':'v','abc'[+index])
     if(view)q.set('view',view)
@@ -4377,7 +4380,10 @@ three/build/three.module.js:
     return link.href
   }
   doc.addEventListener('click',event=>{
-    if(event.target.closest('aside button, #views button'))save()
+    if(event.target.closest('aside button, #views button, #marks g[data-target], #marks g[data-target] *'))save()
+  })
+  if(room==='flat')doc.addEventListener('keydown',event=>{
+    if(event.target.closest('#marks g[data-target]')&&['Enter',' '].includes(event.key))save()
   })
   doc.addEventListener('change',event=>{
     if(event.target.matches('aside input'))save()

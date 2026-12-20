@@ -2,7 +2,9 @@
 
 [Открыть сайт](https://karimovdev.github.io/apartment-3d/)
 
-- [Кухня-столовая](https://karimovdev.github.io/apartment-3d/)
+- [Общая модель](./flat.html) · [Спальня](./flat.html?view=bed) · [Коридор](./flat.html?view=entry)
+- [Схема замеров](./measure.html) · [Листы для печати](./measurements.pdf)
+- [Кухня-столовая](./index.html)
 - [Прихожая](https://karimovdev.github.io/apartment-3d/hall.html)
 - [Гардеробная](https://karimovdev.github.io/apartment-3d/wardrobe.html)
 - [Ванная](https://karimovdev.github.io/apartment-3d/bath.html)
@@ -15,4 +17,4 @@
 
 ## Запуск
 
-Готовые статические страницы работают в браузере с WebGL 2. Для локального запуска всего сайта выполните `python3 -m http.server 8080 --bind 127.0.0.1` в корне репозитория и откройте [локальную страницу](http://localhost:8080/). Каждая страница содержит собственную копию Three.js с текстом лицензии MIT.
+Готовые статические страницы работают в браузере с WebGL 2. Для локального запуска всего сайта выполните `python3 -m http.server 8080 --bind 127.0.0.1` в корне репозитория и откройте [локальную страницу](http://localhost:8080/). Каждая 3D-страница содержит собственную копию Three.js с текстом лицензии MIT.
