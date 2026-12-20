@@ -3,7 +3,7 @@
 [Открыть сайт](https://karimovdev.github.io/apartment-3d/)
 
 - [Общая модель](./flat.html) · [Спальня](./flat.html?view=bed) · [Коридор](./flat.html?view=entry)
-- [Схема замеров](./measure.html) · [Листы для печати](./measurements.pdf)
+- [Схема замеров для печати (PDF)](./measurements.pdf)
 - [Кухня-столовая](./index.html)
 - [Прихожая](https://karimovdev.github.io/apartment-3d/hall.html)
 - [Гардеробная](https://karimovdev.github.io/apartment-3d/wardrobe.html)
