@@ -4345,6 +4345,17 @@ three/build/three.module.js:
     const choice=search.get(id)
     if(/^[0-2]$/.test(choice))byId(id+choice)?.click()
   }
+  const selected=()=>doc.querySelector('[data-layout]'+pressed)
+  function syncKitchen(){
+    const peer=room==='kitchen'?'flat':room==='flat'?'kitchen':null
+    const variant=selected()?.dataset.key
+    if(!peer||!variant)return
+    const a=doc.querySelector('#rooms a[data-room="'+peer+'"]')
+    const params=new URLSearchParams(a.search)
+    if(params.get('v')!==variant)params.delete('size')
+    params.set('v',variant)
+    a.search=params.toString()
+  }
   const rooms=()=>{
     try {
       for(const a of links){
@@ -4353,14 +4364,16 @@ three/build/three.module.js:
         if(last)a.search=new URLSearchParams(last).toString()
       }
     }catch{} // Private browsing may block storage.
+    syncKitchen()
   }
   rooms()
   window.addEventListener('pageshow',rooms)
   function save(){
     const q=new URLSearchParams()
     const view=doc.body.dataset.view||doc.querySelector('[data-view]'+pressed)?.dataset.view
-    const index=doc.querySelector('[data-layout]'+pressed)?.dataset.layout
-    if(index!=null)q.set(room==='wardrobe'?'variant':'v','abc'[+index])
+    const choice=selected()
+    if(choice)q.set(room==='wardrobe'?'variant':'v',choice.dataset.key||'abc'[+choice.dataset.layout])
+    syncKitchen()
     if(view)q.set('view',view)
     for(const el of doc.querySelectorAll('[role=switch]:not(:disabled)')){
       q.set(el.id,el.getAttribute('aria-checked')==='true'?'1':'0')
