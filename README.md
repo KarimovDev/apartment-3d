@@ -6,7 +6,7 @@
 - [Розетки по комнатам](https://karimovdev.github.io/apartment-3d/flat.html?v=d&view=power) · [Схемы розеток, освещения и выключателей (PDF)](./electrical.pdf)
 - [Свет и выключатели](https://karimovdev.github.io/apartment-3d/flat.html?view=lights)
 - [Обмерный план, проверка расстановки и листы для уточнений (PDF)](./measurements.pdf)
-- [Кухня-столовая](./index.html)
+- [Кухня-столовая](./index.html) · [Вариант Д](./index.html?v=e&view=detail) · [План Д](./index.html?v=e&view=plan) · [Вариант Д с размерами (PDF)](./kitchen-d-2-hob.pdf)
 - [Прихожая](https://karimovdev.github.io/apartment-3d/hall.html)
 - [Гардеробная](https://karimovdev.github.io/apartment-3d/wardrobe.html) · [Розетки у зеркала](./wardrobe.html?variant=a&view=power)
 - [Ванная](https://karimovdev.github.io/apartment-3d/bath.html)
